@@ -1,0 +1,16 @@
+QUICK FIX for Firebase Credentials Path Error:
+
+The easiest solution is to:
+1. Copy your service-account.json file to the backend directory
+2. In backend/.env, change:
+   FIREBASE_SERVICE_ACCOUNT_PATH=./service-account.json
+
+This uses a relative path which works on all systems.
+
+OR
+
+If keeping the file in Downloads, use forward slashes in .env:
+FIREBASE_SERVICE_ACCOUNT_PATH=C:/Users/HP/Downloads/AI-Workshop-Kit-20251122T061029Z-1-001/AI-Workshop-Kit/service-account.json
+
+Do NOT use backslashes in .env files - they can cause path issues!
+
